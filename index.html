@@ -428,7 +428,7 @@ footer{padding:40px 0 50px;color:var(--dim);font-size:.85rem;font-family:var(--m
 const PROFILE = {
   name: "Isaiah Contreras",
   role: "Electrical Engineering student building <em>hardware</em>, <em>embedded systems</em>, and the <em>operations</em> that ship them.",
-  summary: "Senior EE student at Texas State University (B.S. expected Fall 2027, minors in Applied Mathematics and Business Administration). I pair hands-on hardware, firmware, and semiconductor work with experience running large-scale operations at Tesla and Amazon.",
+  summary: "Senior EE student at Texas State University (B.S. expected May 2028, minors in Applied Mathematics and Business Administration). I pair hands-on hardware, firmware, and semiconductor work with experience running large-scale operations at Tesla and Amazon.",
   typed: ["// hardware rapid prototyping", "// embedded firmware (ESP-IDF)", "// semiconductor fab + metrology", "// operations at scale"],
   email: "isaiahcontreras115@gmail.com",
   linkedin: "https://www.linkedin.com/in/isaiah-contreras-49a611324",
@@ -1137,7 +1137,7 @@ $("courses").innerHTML = COURSEWORK.map(c => `<span class="chip">${esc(c)}</span
 $("leadList").innerHTML = INVOLVEMENT.map(j => `<div class="reveal"><h3>${esc(j.role)}</h3><p class="meta">${esc(j.org)}</p>${ul(j.points)}</div>`).join("");
 $("contactText").textContent = CONTACT_TEXT;
 $("contactBtns").innerHTML = `<a class="btn solid" href="mailto:${esc(PROFILE.email)}">Email me</a><a class="btn" href="${esc(PROFILE.linkedin)}" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="${esc(PROFILE.github)}" target="_blank" rel="noopener">GitHub</a>` + (PROFILE.resume ? `<a class="btn" href="${esc(PROFILE.resume)}" target="_blank" rel="noopener">Resume</a>` : "");
-$("foot").textContent = `${PROFILE.name} · ${PROFILE.location} · built by hand, hosted on GitHub Pages`;
+$("foot").textContent = `© 2026 ${PROFILE.name} · ${PROFILE.location}`;
 
 /* ---------------- scroll effects ---------------- */
 const rio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("in"); rio.unobserve(e.target); } }), { threshold: .12 });
